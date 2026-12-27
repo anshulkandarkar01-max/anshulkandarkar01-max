@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="36" viewBox="0 0 148 36" role="img" aria-label="Windows .exe">
+  <rect x="2" y="3.5" width="145" height="31.5" rx="9" fill="#1B1B1D"/>
+  <rect x="1" y="1" width="145" height="31.5" rx="9" fill="#1D4ED8" stroke="#1B1B1D" stroke-width="1.5"/>
+  <g transform="translate(14, 9.0)"><svg width="15" height="15" viewBox="0 0 24 24" fill="#FFFFFF"><path d="M3 5.5 10.5 4.4v7.1H3zm8.6-1.3L21 3v8.5h-9.4zM3 12.6h7.5v7.1L3 18.6zm8.6 0H21V21l-9.4-1.3z"/></svg></g>
+  <text x="36" y="21.1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#FFFFFF" letter-spacing="0.1">Windows .exe</text>
+</svg>
