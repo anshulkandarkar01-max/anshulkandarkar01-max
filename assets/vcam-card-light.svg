@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="206" viewBox="0 0 960 206" role="img" aria-label="Vcam Capture v2.0.0 architecture pipeline">
+  <rect width="960" height="206" rx="16" fill="#ffffff"/>
+  <rect x="0.75" y="0.75" width="958.5" height="204.5" rx="15.25" fill="none" stroke="#e4e4ec" stroke-width="1.5"/>
+
+  <text x="36" y="36" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#141418">Vcam Capture — System Architecture</text>
+  <text x="36" y="53" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#52525c">End-to-end Android-to-Windows webcam pipeline (closed-source freeware binary release)</text>
+
+  <rect x="814" y="22" width="110" height="26" rx="13" fill="rgba(37,99,235,0.08)" stroke="rgba(37,99,235,0.30)" stroke-width="1"/>
+  <circle cx="830" cy="35" r="3.2" fill="#059669">
+    <animate attributeName="opacity" values="1;0.4;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="841" y="39" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="650" fill="#2563eb">LIVE v2.0.0</text>
+
+  
+  <g transform="translate(36, 68)">
+    <rect width="180" height="72" rx="12" fill="#f3f4f7" stroke="#cfd0dc" stroke-width="1.2"/>
+    <text x="16" y="23" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="650" fill="#6e6e78" letter-spacing="0.5">01 · CAPTURE</text>
+    <text x="16" y="44" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="680" fill="#141418">Android CameraX</text>
+    <text x="16" y="60" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#52525c">Front/rear · Landscape</text>
+  </g>
+  <g transform="translate(272, 68)">
+    <rect width="180" height="72" rx="12" fill="#f3f4f7" stroke="#cfd0dc" stroke-width="1.2"/>
+    <text x="16" y="23" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="650" fill="#6e6e78" letter-spacing="0.5">02 · TRANSPORT</text>
+    <text x="16" y="44" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="680" fill="#141418">H.264 Stream</text>
+    <text x="16" y="60" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#52525c">USB ADB or Wi-Fi</text>
+  </g>
+  <g transform="translate(508, 68)">
+    <rect width="180" height="72" rx="12" fill="#f3f4f7" stroke="#cfd0dc" stroke-width="1.2"/>
+    <text x="16" y="23" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="650" fill="#6e6e78" letter-spacing="0.5">03 · RECEIVER</text>
+    <text x="16" y="44" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="680" fill="#141418">Windows WPF</text>
+    <text x="16" y="60" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#52525c">Filters · 48 kHz audio</text>
+  </g>
+  <g transform="translate(744, 68)">
+    <rect width="180" height="72" rx="12" fill="rgba(37,99,235,0.08)" stroke="rgba(37,99,235,0.30)" stroke-width="1.2"/>
+    <text x="16" y="23" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="650" fill="#2563eb" letter-spacing="0.5">04 · OUTPUT</text>
+    <text x="16" y="44" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="680" fill="#141418">DirectShow Cam</text>
+    <text x="16" y="60" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#52525c">Discord · OBS · Zoom</text>
+  </g>
+  <line x1="220" y1="104" x2="266" y2="104" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="5 5" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="10" to="0" dur="1.4s" repeatCount="indefinite"/></line><path d="M 263 99 L 269 104 L 263 109" fill="none" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><line x1="456" y1="104" x2="502" y2="104" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="5 5" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="10" to="0" dur="1.4s" repeatCount="indefinite"/></line><path d="M 499 99 L 505 104 L 499 109" fill="none" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><line x1="692" y1="104" x2="738" y2="104" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="5 5" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="10" to="0" dur="1.4s" repeatCount="indefinite"/></line><path d="M 735 99 L 741 104 L 735 109" fill="none" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="36" y="160" width="118" height="26" rx="13.0" fill="#f8f8fb" stroke="#e4e4ec" stroke-width="1"/><text x="95.0" y="176.6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.6" font-weight="550" fill="#52525c" text-anchor="middle">Hardware H.264</text><rect x="164" y="160" width="112" height="26" rx="13.0" fill="#f8f8fb" stroke="#e4e4ec" stroke-width="1"/><text x="220.0" y="176.6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.6" font-weight="550" fill="#52525c" text-anchor="middle">JPEG Fallback</text><rect x="286" y="160" width="122" height="26" rx="13.0" fill="#f8f8fb" stroke="#e4e4ec" stroke-width="1"/><text x="347.0" y="176.6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.6" font-weight="550" fill="#52525c" text-anchor="middle">Echo-Free Audio</text><rect x="418" y="160" width="110" height="26" rx="13.0" fill="#f8f8fb" stroke="#e4e4ec" stroke-width="1"/><text x="473.0" y="176.6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.6" font-weight="550" fill="#52525c" text-anchor="middle">Color Presets</text><rect x="538" y="160" width="126" height="26" rx="13.0" fill="#f8f8fb" stroke="#e4e4ec" stroke-width="1"/><text x="601.0" y="176.6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.6" font-weight="550" fill="#52525c" text-anchor="middle">Blur / Custom BG</text><rect x="674" y="160" width="122" height="26" rx="13.0" fill="#f8f8fb" stroke="#e4e4ec" stroke-width="1"/><text x="735.0" y="176.6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.6" font-weight="550" fill="#52525c" text-anchor="middle">Phone-to-Phone</text><rect x="806" y="160" width="118" height="26" rx="13.0" fill="#f8f8fb" stroke="#e4e4ec" stroke-width="1"/><text x="865.0" y="176.6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.6" font-weight="550" fill="#52525c" text-anchor="middle">x64 / x86 Driver</text>
+</svg>
