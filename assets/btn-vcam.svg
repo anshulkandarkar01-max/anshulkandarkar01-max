@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="40" viewBox="0 0 164 40" role="img" aria-label="Vcam Capture">
+  <rect x="2" y="3.5" width="161" height="35.5" rx="9" fill="#1B1B1D"/>
+  <rect x="1" y="1" width="161" height="35.5" rx="9" fill="#1D4ED8" stroke="#1B1B1D" stroke-width="1.5"/>
+  <g transform="translate(16, 11.0)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="15" height="12" rx="2.5"/><path d="m17 10 5-3v10l-5-3z"/></svg></g>
+  <text x="40" y="23.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="700" fill="#FFFFFF" letter-spacing="0.1">Vcam Capture</text>
+</svg>
