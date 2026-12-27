@@ -2,14 +2,11 @@
 
 <img src="./assets/studio-hero.svg" alt="Anshul Kandharkar — Android, Windows, and web software" width="100%" />
 
-<br/>
+<br/><br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-anshulkandharkar.netlify.app-E84A27?style=for-the-badge&logo=netlify&logoColor=white&labelColor=1B1B1D)](https://anshulkandharkar.netlify.app)
-[![Vcam Capture](https://img.shields.io/badge/Vcam_Capture-v2.0.0-1D4ED8?style=for-the-badge&logo=android&logoColor=white&labelColor=1B1B1D)](https://vcam-capture.netlify.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1B1B1D?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=F6F4EE)](https://www.linkedin.com/in/anshul-kandarkar-950/)
-[![Email](https://img.shields.io/badge/Email-Contact-1B1B1D?style=for-the-badge&logo=gmail&logoColor=E84A27&labelColor=F6F4EE)](mailto:anshulkandharkar@gmail.com)
+<a href="https://anshulkandharkar.netlify.app"><img src="./assets/btn-portfolio.svg" alt="Portfolio" height="40" /></a>&nbsp;&nbsp;<a href="https://vcam-capture.netlify.app"><img src="./assets/btn-vcam.svg" alt="Vcam Capture" height="40" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/anshul-kandarkar-950/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="40" /></a>&nbsp;&nbsp;<a href="mailto:anshulkandharkar@gmail.com"><img src="./assets/btn-email.svg" alt="Email" height="40" /></a>
 
-<br/>
+<br/><br/>
 
 <img src="./assets/signal-hop.svg" alt="Animated frame journey across Vcam Capture: Phone, USB or Wi-Fi link, PC app, and DirectShow virtual camera" width="100%" />
 
@@ -31,12 +28,11 @@ Turn an Android phone into a low-latency USB (ADB) or Wi-Fi webcam for Windows �
   <img src="https://raw.githubusercontent.com/anshulkandarkar01-max/vcam-capture/main/docs/preview-live.webp" alt="Vcam Capture live preview alongside Android fullscreen controls" width="88%" />
 </a>
 
-<br/>
+<br/><br/>
 
-[![Website](https://img.shields.io/badge/Website-vcam--capture.netlify.app-E84A27?style=flat-square&labelColor=1B1B1D)](https://vcam-capture.netlify.app)
-[![Release](https://img.shields.io/badge/Release-v2.0.0-1B1B1D?style=flat-square&labelColor=ECE9E1)](https://github.com/anshulkandarkar01-max/vcam-capture/releases/tag/v2.0.0)
-[![Windows Installer](https://img.shields.io/badge/Download-Windows_.exe-1D4ED8?style=flat-square&logo=windows&logoColor=white&labelColor=1B1B1D)](https://github.com/anshulkandarkar01-max/vcam-capture/releases/download/v2.0.0/VcamCapture_Setup_v2.0.0.exe)
-[![Android APK](https://img.shields.io/badge/Download-Android_.apk-15803D?style=flat-square&logo=android&logoColor=white&labelColor=1B1B1D)](https://github.com/anshulkandarkar01-max/vcam-capture/releases/download/v2.0.0/VcamCapture-Android-v2.0.0.apk)
+<a href="https://vcam-capture.netlify.app"><img src="./assets/btn-site.svg" alt="Official Website" height="36" /></a>&nbsp;&nbsp;<a href="https://github.com/anshulkandarkar01-max/vcam-capture/releases/tag/v2.0.0"><img src="./assets/btn-release.svg" alt="Release v2.0.0" height="36" /></a>&nbsp;&nbsp;<a href="https://github.com/anshulkandarkar01-max/vcam-capture/releases/download/v2.0.0/VcamCapture_Setup_v2.0.0.exe"><img src="./assets/btn-win.svg" alt="Download Windows .exe" height="36" /></a>&nbsp;&nbsp;<a href="https://github.com/anshulkandarkar01-max/vcam-capture/releases/download/v2.0.0/VcamCapture-Android-v2.0.0.apk"><img src="./assets/btn-apk.svg" alt="Download Android .apk" height="36" /></a>
+
+<br/>
 
 <sub><i>Closed-source freeware — binaries and documentation only.</i></sub>
 
