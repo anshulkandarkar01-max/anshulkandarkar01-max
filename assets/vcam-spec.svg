@@ -5,8 +5,8 @@
   <g transform="translate(28, 22)">
     <rect width="218" height="74" rx="11" fill="#FFFFFF" stroke="#1B1B1D" stroke-width="1.35"/>
     <text x="16" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.4" font-weight="700" fill="#E84A27" letter-spacing="0.6">TRANSPORT</text>
-    <text x="16" y="45" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="750" fill="#1B1B1D">USB (ADB) · Wi-Fi</text>
-    <text x="16" y="62" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#57534E">Auto-discovery &amp; hotspot</text>
+    <text x="16" y="45" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="750" fill="#1B1B1D">USB · Wi-Fi · Screen</text>
+    <text x="16" y="62" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#57534E">Screen share + camera PiP</text>
   </g>
   <g transform="translate(258, 22)">
     <rect width="218" height="74" rx="11" fill="#FFFFFF" stroke="#1B1B1D" stroke-width="1.35"/>
