@@ -14,13 +14,13 @@
 
 <br/>
 
-### Featured Release — [Vcam Capture v2.0.0](https://vcam-capture.netlify.app)
+### Featured Release — [Vcam Capture v2.1.0](https://vcam-capture.netlify.app)
 
-Turn an Android phone into a low-latency USB (ADB) or Wi-Fi webcam for Windows — works across **Discord, OBS Studio, Zoom, Microsoft Teams, Google Meet, Chrome, and Edge**, plus a phone-to-phone mode.
+Turn an Android phone into a low-latency USB (ADB) or Wi-Fi webcam and screen-share source for Windows — with free-floating camera PiP, background camera streaming, phone-to-phone mode, and support for **Discord, OBS Studio, Zoom, Microsoft Teams, Google Meet, Chrome, and Edge**.
 
 <div align="center">
 
-<img src="./assets/vcam-spec.svg" alt="Vcam Capture specs — USB/Wi-Fi, Hardware H.264, 48 kHz audio, DirectShow x64/x86" width="100%" />
+<img src="./assets/vcam-spec.svg" alt="Vcam Capture specs — USB/Wi-Fi/Screen share with PiP, Hardware H.264, 48 kHz audio, DirectShow x64/x86" width="100%" />
 
 <br/>
 
@@ -30,7 +30,7 @@ Turn an Android phone into a low-latency USB (ADB) or Wi-Fi webcam for Windows �
 
 <br/><br/>
 
-<a href="https://vcam-capture.netlify.app"><img src="./assets/btn-site.svg" alt="Official Website" height="36" /></a>&nbsp;&nbsp;<a href="https://github.com/anshulkandarkar01-max/vcam-capture/releases/tag/v2.0.0"><img src="./assets/btn-release.svg" alt="Release v2.0.0" height="36" /></a>&nbsp;&nbsp;<a href="https://github.com/anshulkandarkar01-max/vcam-capture/releases/download/v2.0.0/VcamCapture_Setup_v2.0.0.exe"><img src="./assets/btn-win.svg" alt="Download Windows .exe" height="36" /></a>&nbsp;&nbsp;<a href="https://github.com/anshulkandarkar01-max/vcam-capture/releases/download/v2.0.0/VcamCapture-Android-v2.0.0.apk"><img src="./assets/btn-apk.svg" alt="Download Android .apk" height="36" /></a>
+<a href="https://vcam-capture.netlify.app"><img src="./assets/btn-site.svg" alt="Official Website" height="36" /></a>&nbsp;&nbsp;<a href="https://github.com/anshulkandarkar01-max/vcam-capture/releases/tag/v2.1.0"><img src="./assets/btn-release.svg" alt="Release v2.1.0" height="36" /></a>&nbsp;&nbsp;<a href="https://github.com/anshulkandarkar01-max/vcam-capture/releases/download/v2.1.0/VcamCaptureSetup.exe"><img src="./assets/btn-win.svg" alt="Download Windows .exe" height="36" /></a>&nbsp;&nbsp;<a href="https://github.com/anshulkandarkar01-max/vcam-capture/releases/download/v2.1.0/VcamCapture-Android.apk"><img src="./assets/btn-apk.svg" alt="Download Android .apk" height="36" /></a>
 
 <br/>
 
